@@ -21,7 +21,7 @@
         "phpbench/phpbench": "1.7.0",
         "phpstan/phpstan": "2.3.7",
         "phpstan/phpstan-phpunit": "2.1.2",
-        "phpstan/phpstan-strict-rules": "2.1.1",
+        "phpstan/phpstan-strict-rules": "2.1.2",
         "phpunit/phpunit": "12.5.22",
         "rector/rector": "2.8.5"
     },
